@@ -1,0 +1,15 @@
+# Byte-compiled / build
+__pycache__/
+*.pyc
+*.pyo
+
+# Build artifacts
+dist/
+*.egg-info/
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
