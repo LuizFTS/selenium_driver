@@ -9,7 +9,7 @@ setup(
     ],
     python_requires=">=3.9",
     description="Pacote para automação Selenium customizado",
-    author="Seu Nome",
+    author="Luiz Tosta",
     url="https://github.com/seu_usuario/selenium_driver",  # opcional
     long_description=open("README.md", encoding="utf-8").read(),
     long_description_content_type="text/markdown",
